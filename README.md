@@ -117,4 +117,4 @@ Three.js r160 is vendored at `vendor/three.module.js`. No CDN on the page.
 | `data/examples/` | Drop-in packs |
 | `AGENTS.md` | Agent notes and claim bans |
 
-MaleCNS data remains CC BY 4.0 with its authors. Original code here is MIT.
+MaleCNS data remains CC BY 4.0 with its authors. Original code here is under the MIT + NO CLAUDE License (MITNC-1.0).
